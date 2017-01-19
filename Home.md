@@ -9,7 +9,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](http://tinyurl.com/jd8w3sg)
+![](http://funnyanimalpictures.funnypicturesutopia.com/pics/24/Some-Years-Later-After-The-Titanic-Sunk-Very-Funny-Picture.jpg)
 
 
 ### Tiedot
