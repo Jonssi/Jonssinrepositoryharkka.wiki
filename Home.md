@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* K2754
+* [K2754](www.github.com/Jonssi)
 * Versionumero 1
 * [Vaatimusmäärittely](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
 * [Kalasivu](kala-info)
