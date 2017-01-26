@@ -18,4 +18,4 @@ Tämä on harjoitustyön etusivu
 * Versionumero 1
 * [Vaatimusmäärittely](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
 * [Kalasivu](kala-info)
-[ÄLÄ KLIKKAA TÄTÄ] (https://www.youtube.com/watch?v=OWFBqiUgspg)
+* [ÄLÄ KLIKKAA TÄTÄ] (https://www.youtube.com/watch?v=OWFBqiUgspg)
