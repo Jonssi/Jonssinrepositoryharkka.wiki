@@ -16,6 +16,6 @@ Tämä on harjoitustyön etusivu
 
 * [K2754 aka Jonssi](https://github.com/Jonssi)
 * Versionumero 1
-* [Vaatimusmäärittely](https://github.com/Jonssi/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-vaatimusmaarittely.md)
+* [Vaatimusmäärittely](https://github.com/Jonssi/TTOS0100/wiki/Vaatimusmaarittely)
 * [Kalasivu](kala-info)
 * [ÄLÄ KLIKKAA TÄTÄ] (https://www.youtube.com/watch?v=OWFBqiUgspg)
